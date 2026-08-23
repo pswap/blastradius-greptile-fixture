@@ -1,4 +1,4 @@
-MAX_RETRIES = 3
+MAX_RETRIES = 5
 
 
 def retry_payment(payment_id: str, idempotency_key: str) -> list[dict]:
